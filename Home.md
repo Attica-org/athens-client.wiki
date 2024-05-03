@@ -10,7 +10,7 @@
 
 ### Convention
 - [코딩 컨벤션](https://github.com/Attica-org/athens-frontend/wiki/Git-Commit-Message-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [Git Commit Message]()
+- [Git Commit Message](https://github.com/Attica-org/athens-frontend/wiki/Convention-%E2%80%90-Git-Commit-Message-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### Design
 - [Figma](https://github.com/Attica-org/athens-frontend/wiki/Design-%E2%80%90-Figma)
