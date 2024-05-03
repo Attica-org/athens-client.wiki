@@ -13,5 +13,5 @@
 - [Git Commit Message]()
 
 ### Design
-- [Figma]()
+- [Figma](https://github.com/Attica-org/athens-frontend/wiki/Design-%E2%80%90-Figma)
 - [개발 일정 및 마일스톤]()
