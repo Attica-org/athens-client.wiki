@@ -3,6 +3,7 @@
 
 ### 기본 형식
 - `[#{issue-number}] <type>: <description>`
+단, chore type의 경우 issue-number를 제외 가능
 
 #### 예시
 - `[#123] feat: Add login functionality`
