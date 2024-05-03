@@ -6,7 +6,7 @@
 ## 목차
 ### Guide
 - [프로젝트 개요](https://github.com/Attica-org/athens-frontend/wiki/Guide-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94)
-- [설치 및 설정 가이드](https://github.com/Attica-org/athens-frontend/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%84%A4%EC%A0%95-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [설치 및 설정 가이드](https://github.com/Attica-org/athens-frontend/wiki/Guide-%E2%80%90-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%84%A4%EC%A0%95-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 ### Convention
 - [코딩 컨벤션](https://github.com/Attica-org/athens-frontend/wiki/Convention-%E2%80%90-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
