@@ -14,4 +14,4 @@
 
 ### Design
 - [Figma](https://github.com/Attica-org/athens-frontend/wiki/Design-%E2%80%90-Figma)
-- [개발 일정 및 마일스톤]()
+- [개발 일정 및 마일스톤](https://github.com/Attica-org/athens-frontend/wiki/Design-%E2%80%90-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A0%95-%EB%B0%8F-%EB%A7%88%EC%9D%BC%EC%8A%A4%ED%86%A4)
