@@ -2,7 +2,7 @@
 커밋 메시지는 한글로 작성하며, GitHub 이슈 번호를 참조합니다.
 
 ### 기본 형식
-- `[#{issue-number}] <type>: <description>`
+- `[#{issue-number}] <type>: <description>` <br />
 단, chore type의 경우 issue-number를 제외 가능
 
 #### 예시
