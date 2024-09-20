@@ -32,4 +32,3 @@
 
 ## Docs
 ### 🔒 [토큰 사용자 인증 로직](https://github.com/Attica-org/athens-client/wiki/%ED%86%A0%ED%81%B0-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9D%B8%EC%A6%9D-%EB%A1%9C%EC%A7%81)
-### 🗓️ [개발 일정 및 마일스톤-Github Project](https://github.com/Attica-org/athens-frontend/wiki/Design-%E2%80%90-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A0%95-%EB%B0%8F-%EB%A7%88%EC%9D%BC%EC%8A%A4%ED%86%A4)
