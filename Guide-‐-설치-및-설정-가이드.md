@@ -20,7 +20,7 @@ yarn install
 ```
 
 ## 3. 환경 변수 설정 (Set up environment variables)
-루트 경로에 .env 파일을 생성하고, 필요한 환경 변수를 설정합니다.
+루트 경로에 .env 파일을 생성하고, 필요한 환경 변수를 설정합니다. <br/>
 .env 파일이 필요하신 분은 아래의 메일 중 하나로 연락을 주시기 바랍니다.
 
 - dh723@jbnu.ac.kr
