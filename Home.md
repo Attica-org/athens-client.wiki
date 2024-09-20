@@ -32,4 +32,4 @@
 <br />
 
 ## Docs
-### 🔒 [토큰 사용자 인증 로직](https://github.com/Attica-org/athens-client/wiki/%ED%86%A0%ED%81%B0-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9D%B8%EC%A6%9D-%EB%A1%9C%EC%A7%81)
+### 🔒 [토큰 관리 로직](https://github.com/Attica-org/athens-client/wiki/%ED%86%A0%ED%81%B0-%EA%B4%80%EB%A6%AC-%EB%A1%9C%EC%A7%81)
