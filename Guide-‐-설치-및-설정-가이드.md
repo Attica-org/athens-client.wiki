@@ -4,7 +4,7 @@
 이 프로젝트를 실행하기 전에 다음이 필요합니다.
 - Node.js(v18 이상)
 - Yarn(4.1.1 권장)
-- Git <br/>
+- Git 
 ## 1. 프로젝트 클론 (Clone the repository)
 먼저 로컬 환경에 프로젝트를 클론합니다.
 
@@ -12,7 +12,7 @@
 git clone https://github.com/Attica-org/athens-client.git
 cd athens-client
 ```
-<br/>
+
 ## 2. 의존성 설치 (Install dependencies)
 Yarn을 사용하여 의존성을 설치합니다.
 ```bash
