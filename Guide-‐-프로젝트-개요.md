@@ -1,4 +1,4 @@
-### 실시간 익명 채팅 토론 서비스 <img src="https://github.com/user-attachments/assets/6c66ed52-0e6c-421c-84dc-e604222ec553" width="17px" /> 
+## 실시간 익명 채팅 토론 서비스 - Athens <img src="https://github.com/user-attachments/assets/6c66ed52-0e6c-421c-84dc-e604222ec553" width="23px" /> 
 
 자유롭게 의견을 제시하고 상대방을 설득하는 과정에서, 실명으로 진행할 경우 자신의 의견이 불확실하거나 부끄럽게 느껴져 활발한 소통이 어려워질 수 있습니다.
 
