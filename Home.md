@@ -26,7 +26,7 @@
 - 🔷 [Sequence Diagram](https://github.com/Attica-org/athens-backend/wiki/Design-%7C-Sequence-Diagram)
 
 ### UI
-- 🖼️ [Figma](https://github.com/Attica-org/athens-frontend/wiki/Design-%E2%80%90-Figma)
+- 🖼️ [Figma](https://www.figma.com/design/iYACUb0maDyQHGGWFUW0hX/Perona%2C?node-id=67-2010&t=WT2fS4zBy7NfctE3-1)
 
 <br />
 
