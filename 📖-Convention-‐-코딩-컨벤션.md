@@ -4,7 +4,8 @@ Airbnb의 <a href="https://airbnb.io/javascript/react/">Javascript style guide</
 하지만, 다음과 같은 몇 가지 사항들을 수정하여 적용하고 있습니다.
 
 * 수정 사항:
-  - no-unused-vars: 사용하지 않는 변수 사용 가능 -> 배열로 구문 구조 할당 적용시 반복되는 에러로 인해 수정
+  - no-unused-vars: 사용하지 않는 변수 사용 가능 <br />
+    -> 배열로 구문 구조 할당 적용시 반복되는 에러로 인해 수정
 
 <br />
 
