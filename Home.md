@@ -16,7 +16,8 @@
 
 ## 📖 Convention
 - 🖋️ [코딩 컨벤션](https://github.com/Attica-org/athens-client/wiki/%F0%9F%93%96-Convention-%E2%80%90-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- 💬 [Git Commit Message](https://github.com/Attica-org/athens-frontend/wiki/Convention-%E2%80%90-Git-Commit-Message-%EC%BB%A8%EB%B2%A4%EC%85%98)
+    - <a href="https://github.com/airbnb/javascript">Aiabnb javascript style guide github</a>
+- 💬 [Git Commit Message 컨벤션](https://github.com/Attica-org/athens-frontend/wiki/Convention-%E2%80%90-Git-Commit-Message-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 <br />
 
